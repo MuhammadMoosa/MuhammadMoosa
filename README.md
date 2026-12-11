@@ -1,4 +1,4 @@
-# Hi, I'm Muhammad Musa 👋
+# Hi, I'm Muhammadmusa 👋
 
 ### Lead Frontend Engineer | React.js | Next.js | JavaScript | Web Performance
 
